@@ -1,0 +1,614 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #E8D8C4;
+    color: #561C24;            
+    overflow-x: hidden;
+}
+
+/* تنسيق الهيدر المشترك */
+.main-header {
+    background-color: #561C24; 
+    color: #E8D8C4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.plane-header-icon {
+    font-size: 18px;
+    color: #C7B7A3;
+    display: inline-block;
+    transform: rotate(-45deg);
+}
+
+.logo-container h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #E8D8C4;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #E8D8C4;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #C7B7A3;
+}
+
+/* قسم المحتوى الرئيسي لصفحة Home */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 700px;
+}
+
+.hero-content h2 {
+    font-size: 38px;
+    color: #561C24;
+    font-weight: 600;
+}
+
+.about-description {
+    font-size: 15px;
+    color: #6D2932;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.center-plane-container {
+    margin-bottom: 5px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.fly-away-icon {
+    font-size: 65px;
+    color: #6D2932;
+    display: inline-block;
+    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.8s ease-in-out;
+}
+
+.center-plane-container.fly .fly-away-icon {
+    transform: translateX(600px) translateY(-50px) rotate(35deg);
+    opacity: 0;
+}
+
+/* تصميم الزر  */
+.creative-ticket-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: #6D2932;
+    color: #E8D8C4;
+    padding: 15px 40px;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(86, 28, 36, 0.35), 
+                0 5px 15px rgba(109, 41, 50, 0.2);
+    transition: all 0.3s ease;
+    border: 1px dashed rgba(199, 183, 163, 0.4);
+    margin-top: 10px;
+}
+
+.btn-plane-icon {
+    font-size: 14px;
+    color: #C7B7A3;
+    transform: rotate(45deg);
+}
+
+.creative-ticket-btn::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 60%;
+    border-left: 2px dashed #C7B7A3;
+    opacity: 0.5;
+}
+
+.creative-ticket-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(86, 28, 36, 0.45);
+    background-color: #561C24;
+}
+
+/* قسم وجهات السفر */
+.destinations-section {
+    padding: 50px 20px;
+    background-color: #C7B7A3;
+    text-align: center;
+}
+
+.destinations-section h3 {
+    font-size: 32px;
+    color: #561C24;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.destinations-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.destination-card {
+    background-color: #E8D8C4;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(86, 28, 36, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.destination-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.destination-info h4 {
+    font-size: 20px;
+    color: #561C24;
+    margin-bottom: 5px;
+}
+
+.destination-info p {
+    font-size: 14px;
+    color: #6D2932;
+}
+
+/* تنسيقات صفحات الحجز (book.html & book2.html) */
+.booking-hero {
+    background-color: #E8D8C4;
+    padding: 80px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    min-height: 80vh;
+}
+
+.booking-hero h2 {
+    font-size: 36px;
+    color: #561C24;
+    font-weight: 700;
+}
+
+.search-box-container {
+    background-color: #6D2932;
+    padding: 25px 30px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-end;
+    box-shadow: 0 15px 35px rgba(86, 28, 36, 0.3);
+    max-width: 900px;
+    width: 100%;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    flex: 1;
+    min-width: 200px;
+    position: relative;
+}
+
+.search-field label {
+    color: #E8D8C4;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.search-field input {
+    background-color: #E8D8C4;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #561C24;
+    outline: none;
+    width: 100%;
+}
+
+/* القائمة المنسدلة للـ Hover */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #E8D8C4;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    list-style: none;
+    margin-top: 5px;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+    z-index: 100;
+}
+
+.search-field:hover .dropdown-menu {
+    max-height: 200px;
+    opacity: 1;
+}
+
+.dropdown-menu li {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #561C24;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(86, 28, 36, 0.1);
+    transition: background 0.2s;
+}
+
+.dropdown-menu li:hover {
+    background-color: #C7B7A3;
+}
+
+.search-submit-btn {
+    background-color: #C7B7A3;
+    color: #561C24;
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 13px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: 48px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-submit-btn:hover {
+    background-color: #E8D8C4;
+    transform: translateY(-2px);
+}
+
+/* قسم النتائج (book2.html) */
+.flights-results-section {
+    padding: 60px 20px;
+    background-color: #C7B7A3;
+    text-align: center;
+    min-height: 75vh;
+}
+
+.flights-results-section h3 {
+    font-size: 32px;
+    color: #561C24;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+.flight-card {
+    background-color: #E8D8C4;
+    border-radius: 12px;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 8px 20px rgba(86, 28, 36, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.flight-card:hover {
+    transform: translateY(-4px);
+}
+
+.airline-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5px;
+}
+
+.airline-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #561C24;
+}
+
+.flight-time {
+    font-size: 14px;
+    color: #6D2932;
+}
+
+.flight-price-action {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #561C24;
+}
+
+.select-flight-btn {
+    background-color: #6D2932;
+    color: #E8D8C4;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.select-flight-btn:hover {
+    background-color: #561C24;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #561C24;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* الفوتر المشترك */
+.main-footer {
+    background-color: #561C24;
+    color: #E8D8C4;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+/* book3*/
+/* 
+   تنسيق صفحة إدخال بيانات المسافر
+  
+/* ضبط الشاشة لتكون مرنة والفوتر بالأسفل دائماً */
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #E8D8C4;
+}
+
+/* تنسيق وتوسيط قسم الحقول */
+.select-fly {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 20px;
+    background-color: #6D2932; /* الصندوق البرغندي الفاخر */
+    max-width: 500px;
+    width: 100%;
+    margin: 40px auto;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(86, 28, 36, 0.3);
+}
+
+/* تنسيق الحقل الواحد وتسميته */
+.select-card {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 100%;
+}
+
+.select-card label {
+    color: #E8D8C4;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.select-card input {
+    background-color: #E8D8C4;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #561C24;
+    outline: none;
+    width: 100%;
+}
+
+.select-card input::placeholder {
+    color: #8c7b68;
+}
+
+/* تنسيق قائمة اختيار الفئة لتتطابق مع باقي الحقول */
+.select-card select {
+    background-color: #E8D8C4;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #561C24;
+    outline: none;
+    width: 100%;
+    cursor: pointer;
+}
+
+.select-card select option {
+    background-color: #E8D8C4;
+    color: #561C24;
+}
+
+/* حاوية زر الحجز لتكون مرتبة */
+.bot {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* زر الـ Book */
+.bot .search-submit-btn {
+    background-color: #6D2932;
+    color: #E8D8C4;
+    border: 2px dashed #C7B7A3;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.bot .search-submit-btn:hover {
+    background-color: #561C24;
+    transform: translateY(-2px);
+}
+/* 
+   تنسيقات صفحة التلخيص وحاسبة السعر (book4.html)
+   */
+.summary-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.summary-container h2 {
+    font-size: 32px;
+    color: #561C24;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.summary-card {
+    background-color: #6D2932;
+    padding: 35px 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(86, 28, 36, 0.3);
+    max-width: 500px;
+    width: 100%;
+    color: #E8D8C4;
+}
+
+.summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+.detail-row strong {
+    color: #E8D8C4;
+}
+
+.summary-divider {
+    border: 0;
+    height: 1px;
+    background-color: rgba(232, 216, 196, 0.3);
+    margin: 10px 0;
+}
+
+.total-row {
+    font-size: 18px;
+    font-weight: 700;
+    color: #C7B7A3;
+}
+
+.total-row strong {
+    font-size: 22px;
+    color: #C7B7A3;
+}
+
+.confirm-btn {
+    background-color: #C7B7A3;
+    color: #561C24;
+    border: none;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.confirm-btn:hover {
+    background-color: #E8D8C4;
+    transform: translateY(-2px);
+}

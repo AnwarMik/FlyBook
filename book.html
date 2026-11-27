@@ -1,0 +1,65 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fly Book - Book Your Flight</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <h1>Fly Book</h1>
+            <span class="plane-header-icon">✈</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="book.html" class="active">Book</a>
+            <a href="#">About Us</a>
+        </nav>
+    </header>
+
+    <section class="booking-hero">
+        <h2>Find Your Perfect Flight</h2>
+        <div class="search-box-container">
+            <div class="search-field">
+                <label>From</label>
+                <input type="text" placeholder="Select City" autocomplete="off">
+                <ul class="dropdown-menu">
+                    <li>Riyadh (RUH)</li>
+                    <li>Dubai (DXB)</li>
+                    <li>Jeddah (JED)</li>
+                    <li>Doha (DOH)</li>
+                </ul>
+            </div>
+
+            <div class="search-field">
+                <label>To</label>
+                <input type="text" placeholder="Select Destination" autocomplete="off">
+                <ul class="dropdown-menu">
+                    <li>Paris (CDG)</li>
+                    <li>London (LHR)</li>
+                    <li>Tokyo (HND)</li>
+                    <li>New York (JFK)</li>
+                </ul>
+            </div>
+
+            <div class="search-field">
+                <label>Date</label>
+                <input type="date">
+            </div>
+
+            <a href="book2.html" class="search-submit-btn">Search Flights</a>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Fly Book. All rights reserved.</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

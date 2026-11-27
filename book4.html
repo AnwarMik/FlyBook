@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fly Book - Booking Summary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <h1>Fly Book</h1>
+            <span class="plane-header-icon">✈</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="book.html" class="active">Book</a>
+            <a href="#">About Us</a>
+        </nav>
+    </header>
+
+    <main class="summary-container">
+        <h2>Booking Summary & Total</h2>
+
+        <div class="summary-card">
+            <div class="summary-details">
+                <div class="detail-row">
+                    <span>Passenger Name:</span>
+                    <strong id="summaryName">-</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Email:</span>
+                    <strong id="summaryEmail">-</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Flight Class:</span>
+                    <strong id="summaryClass">-</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Number of Passengers:</span>
+                    <strong id="summaryPassengers">-</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Price Per Ticket:</span>
+                    <strong id="summaryUnitPrice">-</strong>
+                </div>
+                <hr class="summary-divider">
+                <div class="detail-row total-row">
+                    <span>Total Amount:</span>
+                    <strong id="summaryTotal">SAR 0</strong>
+                </div>
+            </div>
+
+            <button class="confirm-btn" onclick="alert('Booking Confirmed Successfully! 🎉')">Confirm & Pay</button>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Fly Book. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
